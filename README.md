@@ -1,6 +1,6 @@
 <!-- Animated header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=INAMDARTANVEER&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Building%20ideas%20into%20digital%20experiences&descAlignY=60&descSize=15" width="100%" alt="Profile header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=TANVIR%20INAMDAR&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Building%20ideas%20into%20digital%20experiences&descAlignY=60&descSize=15" width="100%" alt="Profile header" />
 </div>
 
 <div align="center">
@@ -51,6 +51,17 @@
     </td>
   </tr>
 </table>
+
+## 🦸‍♂️ MARVEL FAN UNIVERSE
+
+<div align="center">
+  <img src="https://img.shields.io/badge/MARVEL-FAN-ED1D24?style=for-the-badge&logo=marvel&logoColor=white" alt="Marvel fan" />
+  <img src="https://img.shields.io/badge/MCU-ALL%20THE%20WAY-111111?style=for-the-badge&logo=映画&logoColor=white" alt="Marvel Cinematic Universe fan" />
+  <br/><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&pause=1300&color=ED1D24&center=true&vCenter=true&width=500&lines=Whatever+it+takes.;I+can+do+this+all+day.;Avengers%2C+assemble!" alt="Marvel quotes" />
+  <br/>
+  <em>One universe. Countless heroes. A fan for life. ❤️</em>
+</div>
 
 ## 📊 GitHub Overview
 
