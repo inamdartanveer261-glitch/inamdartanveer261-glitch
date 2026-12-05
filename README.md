@@ -5,7 +5,7 @@
 
 <div align="center">
   <a href="https://github.com/inamdartanveer261-glitch">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1100&color=38BDF8&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Inam+Dartanveer;Exploring+AI+%26+software+development;Turning+curiosity+into+projects" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1100&color=38BDF8&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Tanvir+Inamdar;Exploring+AI+%26+software+development;Turning+curiosity+into+projects" alt="Typing introduction" />
   </a>
 </div>
 
