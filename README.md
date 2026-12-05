@@ -60,20 +60,36 @@
     <td width="50%">
       <h3>🏟️ Matchday Arena</h3>
       <p><strong>3D Stadium Seat Picker — Showcase</strong></p>
-      <p>An interactive 3D stadium ticket-booking concept where visitors explore stands, choose seats, preview the view, and see a ticket experience. Repository includes screenshots, build notes, prompts, and pseudocode.</p>
+      <p>An interactive 3D stadium ticket-booking concept where visitors explore stands, choose seats, preview the view, and see a ticket experience.</p>
       <a href="https://github.com/inamdartanveer261-glitch/3D-Ticket-Booking-">Explore Matchday Arena →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🎬 ClipNova AI</h3>
+      <p><strong>AI Video Clipping & Teaser Generator</strong></p>
+      <p>An AI-assisted video workflow for finding highlights in long-form videos and creating short clips with subtitles, teaser hooks, and thumbnails.</p>
+      <p><strong>Tech:</strong> Python · Faster-Whisper · Gemini · FFmpeg</p>
+      <a href="https://github.com/inamdartanveer261-glitch/ClipNova-AI">Explore ClipNova AI →</a>
+    </td>
+    <td width="50%">
+      <h3>🏎️ F1 Dashboard</h3>
+      <p><strong>Formula 1 Data & Racing Dashboard</strong></p>
+      <p>A racing-focused project for exploring driver information, teams, race schedules, results, and circuit experiences.</p>
+      <p><strong>Tech:</strong> HTML · CSS · JavaScript · APIs</p>
+      <a href="https://github.com/inamdartanveer261-glitch/F1-Dashboard">Explore F1 Dashboard →</a>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://github.com/inamdartanveer261-glitch?tab=repositories"><img src="https://img.shields.io/badge/More%20Work-View%20All%20Repositories-203A43?style=for-the-badge&logo=github" alt="View all repositories" /></a>
+  <a href="https://github.com/inamdartanveer261-glitch?tab=repositories"><img src="https://img.shields.io/badge/⚡_EXPLORE-ALL_MY_REPOSITORIES-203A43?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
 </p>
 
 ## 🧰 Technologies & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,sqlite,git,github,linux&theme=dark" alt="Technologies used in projects and learning" />
+  <img src="https://skillicons.dev/icons?i=python,flask,sqlite,js,html,css,git,github,linux&theme=dark" alt="Technologies used in projects and learning" />
 </div>
 <p align="center"><em>Technologies represented here are based on my current project work and learning journey — not a claim of expert-level proficiency.</em></p>
 
