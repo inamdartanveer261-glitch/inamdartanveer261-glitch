@@ -18,45 +18,63 @@
 
 ## 👨‍💻 About Me
 
-- 🌱 Learning, experimenting, and building through hands-on projects.
-- 🤖 Interested in AI-powered applications and useful software.
-- 🧩 I enjoy exploring ideas and turning them into working projects.
-- 🚀 Always curious about what I can build next.
+- 🌱 A curious learner who enjoys building and understanding software projects.
+- 🤖 Interested in AI-powered applications, problem-solving, and practical technology.
+- 🧩 I enjoy collaborating, experimenting, and learning by doing.
+- 🎯 Currently focusing on strengthening my programming and software-development foundations.
 
-## ✨ Featured Projects
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%">
-      <h3>🎬 ClipNova-AI</h3>
-      <p>AI-assisted video clipping project focused on turning long videos into short-form highlights.</p>
-      <a href="https://github.com/inamdartanveer261-glitch/ClipNova-AI">View repository →</a>
-    </td>
-    <td width="50%">
       <h3>🏥 MEDFLOW</h3>
-      <p>Hospital operations simulation exploring patient flow, scheduling, and resource management.</p>
-      <a href="https://github.com/inamdartanveer261-glitch/TeamSKKG_PS3_MedFlow">View repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🏟️ 3D Ticket Booking</h3>
-      <p>A 3D stadium seat-selection concept with an immersive seat-view experience.</p>
-      <a href="https://github.com/inamdartanveer261-glitch/3D-Ticket-Booking-">View repository →</a>
+      <p><strong>Hospital Operations Simulation</strong></p>
+      <p>A team project that simulates patient flow, scheduling, hospital resources, and wait-time prediction. Includes a Flask backend, SQLite database, simulation engine, and an AI explanation layer.</p>
+      <p><strong>Tech:</strong> Python · Flask · SQLite · Machine Learning</p>
+      <a href="https://github.com/inamdartanveer261-glitch/TeamSKKG_PS3_MedFlow">Explore MEDFLOW →</a>
     </td>
     <td width="50%">
-      <h3>🧪 More experiments</h3>
-      <p>Browse my repositories to see what I'm exploring and building.</p>
-      <a href="https://github.com/inamdartanveer261-glitch?tab=repositories">Explore all repositories →</a>
+      <h3>🏟️ Matchday Arena</h3>
+      <p><strong>3D Stadium Seat Picker — Showcase</strong></p>
+      <p>An interactive 3D stadium ticket-booking concept where visitors explore stands, choose seats, preview the view, and see a ticket experience. Repository includes screenshots, build notes, prompts, and pseudocode.</p>
+      <a href="https://github.com/inamdartanveer261-glitch/3D-Ticket-Booking-">Explore Matchday Arena →</a>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://github.com/inamdartanveer261-glitch?tab=repositories"><img src="https://img.shields.io/badge/More%20Work-View%20All%20Repositories-203A43?style=for-the-badge&logo=github" alt="View all repositories" /></a>
+</p>
+
+## 🎯 Campus Placement Preparation
+
+I'm building my foundation step by step and preparing to become internship- and placement-ready.
+
+| Area | Focus |
+|---|---|
+| 💻 Programming | Build strong fundamentals in a core language |
+| 🧠 DSA | Arrays, strings, searching, sorting, recursion, and problem-solving |
+| 🗄️ DBMS & SQL | Queries, joins, keys, normalization, and database concepts |
+| 🧱 Core CS | OOP, Operating Systems, and Computer Networks |
+| 🌐 Development | APIs, debugging, and building practical projects |
+| 🛠️ Developer Tools | Git, GitHub, Linux basics, and documentation |
+| 🗣️ Interview Skills | Aptitude, communication, and explaining projects clearly |
+
+**My approach:** learn the concepts, practise them, build something real, and document what I learn. I’ll keep updating this profile as I make progress.
+
+## 🧰 Technologies & Tools
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,sqlite,git,github,linux&theme=dark" alt="Technologies used in projects and learning" />
+</div>
+<p align="center"><em>Technologies represented here are based on my current project work and learning journey — not a claim of expert-level proficiency.</em></p>
 
 ## 🦸‍♂️ MARVEL FAN UNIVERSE
 
 <div align="center">
   <img src="https://img.shields.io/badge/MARVEL-FAN-ED1D24?style=for-the-badge&logo=marvel&logoColor=white" alt="Marvel fan" />
-  <img src="https://img.shields.io/badge/MARVEL-CINEMATIC%20UNIVERSE-111111?style=for-the-badge" alt="Marvel Cinematic Universe fan" />
+  <img src="https://img.shields.io/badge/MARVEL-CINEMATIC%20UNIVERSE-111111?style=for-the-badge" alt="Marvel Cinematic Universe" />
   <br/><br/>
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&pause=1300&color=ED1D24&center=true&vCenter=true&width=500&lines=Whatever+it+takes.;I+can+do+this+all+day.;Avengers%2C+assemble!" alt="Marvel quotes" />
   <br/>
