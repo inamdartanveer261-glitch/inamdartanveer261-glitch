@@ -47,22 +47,6 @@
   <a href="https://github.com/inamdartanveer261-glitch?tab=repositories"><img src="https://img.shields.io/badge/More%20Work-View%20All%20Repositories-203A43?style=for-the-badge&logo=github" alt="View all repositories" /></a>
 </p>
 
-## 🎯 Campus Placement Preparation
-
-I'm building my foundation step by step and preparing to become internship- and placement-ready.
-
-| Area | Focus |
-|---|---|
-| 💻 Programming | Build strong fundamentals in a core language |
-| 🧠 DSA | Arrays, strings, searching, sorting, recursion, and problem-solving |
-| 🗄️ DBMS & SQL | Queries, joins, keys, normalization, and database concepts |
-| 🧱 Core CS | OOP, Operating Systems, and Computer Networks |
-| 🌐 Development | APIs, debugging, and building practical projects |
-| 🛠️ Developer Tools | Git, GitHub, Linux basics, and documentation |
-| 🗣️ Interview Skills | Aptitude, communication, and explaining projects clearly |
-
-**My approach:** learn the concepts, practise them, build something real, and document what I learn. I’ll keep updating this profile as I make progress.
-
 ## 🧰 Technologies & Tools
 
 <div align="center">
