@@ -56,7 +56,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/MARVEL-FAN-ED1D24?style=for-the-badge&logo=marvel&logoColor=white" alt="Marvel fan" />
-  <img src="https://img.shields.io/badge/MCU-ALL%20THE%20WAY-111111?style=for-the-badge&logo=映画&logoColor=white" alt="Marvel Cinematic Universe fan" />
+  <img src="https://img.shields.io/badge/MARVEL-CINEMATIC%20UNIVERSE-111111?style=for-the-badge" alt="Marvel Cinematic Universe fan" />
   <br/><br/>
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&pause=1300&color=ED1D24&center=true&vCenter=true&width=500&lines=Whatever+it+takes.;I+can+do+this+all+day.;Avengers%2C+assemble!" alt="Marvel quotes" />
   <br/>
