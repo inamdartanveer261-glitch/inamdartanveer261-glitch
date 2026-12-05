@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://gh.crafter.run/inamdartanveer261-glitch?theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://gh.crafter.run/inamdartanveer261-glitch?theme=light" />
+  <img alt="inamdartanveer261-glitch's GitHub profile" src="https://gh.crafter.run/inamdartanveer261-glitch?theme=dark" />
+</picture>
+
 ## Hi there 👋
 
 <!--
