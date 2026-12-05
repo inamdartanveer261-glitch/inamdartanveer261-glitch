@@ -23,6 +23,29 @@
 - 🧩 I enjoy collaborating, experimenting, and learning by doing.
 - 🎯 Currently focusing on strengthening my programming and software-development foundations.
 
+## 🏎️ APEX — Ultimate Formula 1 Experience
+
+<div align="center">
+  <a href="https://apex-f1-d3902.web.app/">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:7f1d1d,100:dc2626&height=145&section=header&text=APEX&fontSize=64&fontColor=ffffff&fontAlignY=43&desc=THE%20ULTIMATE%20F1%20FAN%20DASHBOARD&descSize=14&descAlignY=76" width="100%" alt="APEX Formula 1 dashboard banner" />
+  </a>
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&pause=1000&color=EF4444&center=true&vCenter=true&width=620&lines=Explore+the+world+of+Formula+1;Live+timing+%7C+Driver+profiles+%7C+Race+archives;Built+for+the+love+of+motorsport" alt="APEX animated tagline" />
+  <br/><br/>
+  <a href="https://apex-f1-d3902.web.app/"><img src="https://img.shields.io/badge/🚀_OPEN_APEX-LIVE_WEBSITE-dc2626?style=for-the-badge&logo=f1&logoColor=white" alt="Open APEX website" /></a>
+  <a href="https://github.com/inamdartanveer261-glitch/F1-Dashboard"><img src="https://img.shields.io/badge/VIEW-SOURCE_CODE-111827?style=for-the-badge&logo=github&logoColor=white" alt="View APEX source code" /></a>
+</div>
+
+**APEX** is an independent Formula 1 fan dashboard featuring driver profiles, championship standings, race-weekend data, historical results, strategy insights and an interactive 3D Circuit Lab.
+
+**Highlights:** Live/recent timing · Driver archive · Race calendar · Results archive · Team overview · Pitwall assistant · Driver watchlist · 3D circuits · Responsive design · Installable PWA
+
+**Built with:** HTML5 · CSS3 · JavaScript · Three.js · OpenF1 API · Jolpica F1 API
+
+> APEX is an unofficial fan project and is not affiliated with Formula 1, FIA or any racing team. Live data availability depends on public API feeds.
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
