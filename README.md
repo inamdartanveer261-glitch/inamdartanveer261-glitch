@@ -1,3 +1,10 @@
+<div align="center">
+  <img src="./tanvir_github_intro-2.gif" width="100%" alt="Tanvir Red Bull F1 intro animation" />
+  <h1>Hi, it's Tanvir 🏎️</h1>
+</div>
+
+---
+
 <!-- Animated header -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=TANVIR%20INAMDAR&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Building%20ideas%20into%20digital%20experiences&descAlignY=60&descSize=15" width="100%" alt="Profile header" />
