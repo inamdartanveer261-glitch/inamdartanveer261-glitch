@@ -1,3 +1,12 @@
+<!-- gh-ascii profile card -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+    <img alt="Tanvir Inamdar's GitHub profile in ASCII" src="dark_mode.svg" width="100%" />
+  </picture>
+</div>
+
 <!-- Animated header -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=TANVIR%20INAMDAR&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Building%20ideas%20into%20digital%20experiences&descAlignY=60&descSize=15" width="100%" alt="Profile header" />
@@ -127,30 +136,14 @@
   <em>Thanks for stopping by — keep building, keep learning. ✨</em>
 </div>
 
-<!-- ASCII profile card -->
+<!-- gh-ascii profile card -->
 <div align="center">
-
-<pre>
-╔══════════════════════════════════════════════════════╗
-║                                                      ║
-║   ████████╗ █████╗ ███╗   ██╗██╗   ██╗██╗██████╗    ║
-║   ╚══██╔══╝██╔══██╗████╗  ██║██║   ██║██║██╔══██╗   ║
-║      ██║   ███████║██╔██╗ ██║██║   ██║██║██████╔╝   ║
-║      ██║   ██╔══██║██║╚██╗██║╚██╗ ██╔╝██║██╔══██╗   ║
-║      ██║   ██║  ██║██║ ╚████║ ╚████╔╝ ██║██║  ██║   ║
-║      ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝  ╚═══╝  ╚═╝╚═╝  ╚═╝   ║
-║                                                      ║
-║                  TANVIR INAMDAR                     ║
-║             AI & SOFTWARE DEVELOPMENT               ║
-║                                                      ║
-║   > Building projects   > Learning every day        ║
-║   > Exploring AI        > Into Formula 1             ║
-║                                                      ║
-║              KEEP BUILDING. KEEP LEARNING.           ║
-╚══════════════════════════════════════════════════════╝
-</pre>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+    <img alt="Tanvir Inamdar's GitHub profile in ASCII" src="dark_mode.svg" width="100%" />
+  </picture>
 </div>
 
-
+<!-- The SVG snapshots are refreshed daily by .github/workflows/refresh-card.yml -->
 <!-- Profile README refresh — 15 Dec 2026 -->
