@@ -1,9 +1,9 @@
 <!-- gh-ascii profile card -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-    <img alt="Tanvir Inamdar's GitHub profile in ASCII" src="dark_mode.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://gh.crafter.run/inamdartanveer261-glitch?theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://gh.crafter.run/inamdartanveer261-glitch?theme=light" />
+    <img alt="Tanvir Inamdar's GitHub profile in ASCII" src="https://gh.crafter.run/inamdartanveer261-glitch?theme=dark" width="100%" />
   </picture>
 </div>
 
@@ -136,14 +136,4 @@
   <em>Thanks for stopping by — keep building, keep learning. ✨</em>
 </div>
 
-<!-- gh-ascii profile card -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-    <img alt="Tanvir Inamdar's GitHub profile in ASCII" src="dark_mode.svg" width="100%" />
-  </picture>
-</div>
-
-<!-- The SVG snapshots are refreshed daily by .github/workflows/refresh-card.yml -->
 <!-- Profile README refresh — 15 Dec 2026 -->
