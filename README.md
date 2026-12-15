@@ -129,7 +129,27 @@
 
 <!-- ASCII profile card -->
 <div align="center">
-  <img src="https://gh.crafter.run/inamdartanveer261-glitch?theme=dark" alt="GitHub ASCII profile card" />
+
+<pre>
+╔══════════════════════════════════════════════════════╗
+║                                                      ║
+║   ████████╗ █████╗ ███╗   ██╗██╗   ██╗██╗██████╗    ║
+║   ╚══██╔══╝██╔══██╗████╗  ██║██║   ██║██║██╔══██╗   ║
+║      ██║   ███████║██╔██╗ ██║██║   ██║██║██████╔╝   ║
+║      ██║   ██╔══██║██║╚██╗██║╚██╗ ██╔╝██║██╔══██╗   ║
+║      ██║   ██║  ██║██║ ╚████║ ╚████╔╝ ██║██║  ██║   ║
+║      ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝  ╚═══╝  ╚═╝╚═╝  ╚═╝   ║
+║                                                      ║
+║                  TANVIR INAMDAR                     ║
+║             AI & SOFTWARE DEVELOPMENT               ║
+║                                                      ║
+║   > Building projects   > Learning every day        ║
+║   > Exploring AI        > Into Formula 1             ║
+║                                                      ║
+║              KEEP BUILDING. KEEP LEARNING.           ║
+╚══════════════════════════════════════════════════════╝
+</pre>
+
 </div>
 
 
