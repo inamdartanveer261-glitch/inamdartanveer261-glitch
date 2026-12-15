@@ -1,0 +1,42 @@
+name: Refresh gh-ascii profile card
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/refresh-card.yml"
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-gh-ascii-card
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download dark and light cards
+        env:
+          HANDLE: inamdartanveer261-glitch
+          GH_ASCII_URL: https://gh.crafter.run
+        run: |
+          curl -fsSL --retry 3 "$GH_ASCII_URL/$HANDLE?theme=dark" -o dark_mode.svg
+          curl -fsSL --retry 3 "$GH_ASCII_URL/$HANDLE?theme=light" -o light_mode.svg
+      - name: Commit updated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dark_mode.svg light_mode.svg
+          if git diff --cached --quiet; then
+            echo "Cards unchanged."
+          else
+            git commit -m "chore: refresh gh-ascii profile card"
+            git push
+          fi
